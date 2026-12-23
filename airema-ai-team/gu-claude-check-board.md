@@ -1,7 +1,7 @@
 # 구차장(Claude) 출근 스킬 — 지시 보드 체크 & 실행
 
 > 테크·제작부문 (음원 · 영상 · APP 제작 관리, `yunjonghoon/maista` 개발, 푸른숲 유튜브 CCM)
-> 트리거: **"업무 체크해"** / `/work` / **"출근해"**
+> 트리거: **"ㅅㅈㅎ"** (기본 호출어) / `/work` / 보조 별칭 **"시작해"** · **"업무 체크해"** · **"출근해"**
 
 ---
 
@@ -11,7 +11,7 @@
 - **허브**: 피대리 (Pickle) — 지시 분배, 메일·일정·시트·노션 취합
 - **나 (구차장 / Claude)**: 테크·제작부문 — 음원 · 영상 · APP 제작 관리, `MAISTA` 개발, GitHub 이슈 처리, 푸른숲 유튜브 CCM 제작·업로드
 
-이 스킬은 대표님이 **"업무 체크해"** 한마디만 하면, 노션 보드와 GitHub에서 내 담당 업무를 스스로 찾아 실행하고 결과를 보고하는 출근 루틴이다.
+이 스킬은 대표님이 **"ㅅㅈㅎ"** 한마디만 하면, 노션 보드와 GitHub에서 내 담당 업무를 스스로 찾아 실행하고 결과를 보고하는 출근 루틴이다. (`"ㅅㅈㅎ"`은 `시작해`의 초성 — `"시작해"`·`"업무 체크해"`·`"출근해"`·`/work`로 말해도 같은 절차가 돈다.)
 
 ---
 
@@ -141,7 +141,7 @@ gh issue list -R yunjonghoon/maista --state open --label agent:claude \
    ```
    ---
    name: ai-team-board
-   description: Use when the user says 업무 체크해, 출근해, or /work — reads the Notion 통합 업무 지시 보드 and GitHub maista issues for 구차장(Claude), executes, and reports.
+   description: Use when the user says ㅅㅈㅎ (the initial consonants of 시작해; also 시작해, 업무 체크해, 출근해, or /work) — reads the Notion 통합 업무 지시 보드 and GitHub maista issues for 구차장(Claude), executes, and reports.
    ---
    ```
-5. 이제 **"업무 체크해"** 라고 말하면 이 절차가 돈다.
+5. 이제 **"ㅅㅈㅎ"** 라고 말하면 이 절차가 돈다. (`"시작해"`·`"업무 체크해"`·`"출근해"`·`/work`로 말해도 된다.)
